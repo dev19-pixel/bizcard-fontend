@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5504],{1787:(s,e,u)=>{"use strict";u.r(e),u.d(e,{default:()=>t});var n=u(2378),r=u(3923);function t(){return(0,n.jsx)(r.A,{slug:"business-cards"})}},5308:(s,e,u)=>{Promise.resolve().then(u.bind(u,1787))}},s=>{s.O(0,[6198,3923,9031,684,7358],()=>s(s.s=5308)),_N_E=s.O()}]);

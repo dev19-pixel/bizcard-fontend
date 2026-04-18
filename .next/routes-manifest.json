@@ -1,0 +1,312 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [
+      {
+        "source": "/api/:path*",
+        "destination": "http://localhost:5001/api/:path*",
+        "regex": "^/api(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+      },
+      {
+        "source": "/uploads/:path*",
+        "destination": "http://localhost:5001/uploads/:path*",
+        "regex": "^/uploads(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+      }
+    ],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/products/business-cards/[productSlug]",
+      "regex": "^/products/business\\-cards/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPproductSlug": "nxtPproductSlug"
+      },
+      "namedRegex": "^/products/business\\-cards/(?<nxtPproductSlug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/products/[slug]",
+      "regex": "^/products/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/products/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/products/[slug]/[productSlug]",
+      "regex": "^/products/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug",
+        "nxtPproductSlug": "nxtPproductSlug"
+      },
+      "namedRegex": "^/products/(?<nxtPslug>[^/]+?)/(?<nxtPproductSlug>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/account",
+      "regex": "^/account(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account(?:/)?$"
+    },
+    {
+      "page": "/account/gift-cards",
+      "regex": "^/account/gift\\-cards(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/gift\\-cards(?:/)?$"
+    },
+    {
+      "page": "/account/orders",
+      "regex": "^/account/orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/orders(?:/)?$"
+    },
+    {
+      "page": "/account/refer",
+      "regex": "^/account/refer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/refer(?:/)?$"
+    },
+    {
+      "page": "/account/reorder",
+      "regex": "^/account/reorder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/reorder(?:/)?$"
+    },
+    {
+      "page": "/account/saved-projects",
+      "regex": "^/account/saved\\-projects(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/saved\\-projects(?:/)?$"
+    },
+    {
+      "page": "/account/settings",
+      "regex": "^/account/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/settings(?:/)?$"
+    },
+    {
+      "page": "/account/support",
+      "regex": "^/account/support(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/support(?:/)?$"
+    },
+    {
+      "page": "/account/wholesale",
+      "regex": "^/account/wholesale(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account/wholesale(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/business-services",
+      "regex": "^/business\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/business\\-services(?:/)?$"
+    },
+    {
+      "page": "/cart",
+      "regex": "^/cart(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cart(?:/)?$"
+    },
+    {
+      "page": "/checkout",
+      "regex": "^/checkout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkout(?:/)?$"
+    },
+    {
+      "page": "/checkout/payment",
+      "regex": "^/checkout/payment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkout/payment(?:/)?$"
+    },
+    {
+      "page": "/checkout/shipping",
+      "regex": "^/checkout/shipping(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkout/shipping(?:/)?$"
+    },
+    {
+      "page": "/checkout/success",
+      "regex": "^/checkout/success(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkout/success(?:/)?$"
+    },
+    {
+      "page": "/cookies",
+      "regex": "^/cookies(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cookies(?:/)?$"
+    },
+    {
+      "page": "/design/business-cards",
+      "regex": "^/design/business\\-cards(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/design/business\\-cards(?:/)?$"
+    },
+    {
+      "page": "/design/upload",
+      "regex": "^/design/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/design/upload(?:/)?$"
+    },
+    {
+      "page": "/forgot-password",
+      "regex": "^/forgot\\-password(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/forgot\\-password(?:/)?$"
+    },
+    {
+      "page": "/help",
+      "regex": "^/help(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/help(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/privacy",
+      "regex": "^/privacy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy(?:/)?$"
+    },
+    {
+      "page": "/products",
+      "regex": "^/products(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products(?:/)?$"
+    },
+    {
+      "page": "/products/business-cards",
+      "regex": "^/products/business\\-cards(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/business\\-cards(?:/)?$"
+    },
+    {
+      "page": "/products/business-cards/design",
+      "regex": "^/products/business\\-cards/design(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/business\\-cards/design(?:/)?$"
+    },
+    {
+      "page": "/products/business-cards/original",
+      "regex": "^/products/business\\-cards/original(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/business\\-cards/original(?:/)?$"
+    },
+    {
+      "page": "/products/notebooks",
+      "regex": "^/products/notebooks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/notebooks(?:/)?$"
+    },
+    {
+      "page": "/products/promotional",
+      "regex": "^/products/promotional(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/promotional(?:/)?$"
+    },
+    {
+      "page": "/products/stickers",
+      "regex": "^/products/stickers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/products/stickers(?:/)?$"
+    },
+    {
+      "page": "/sample-packs",
+      "regex": "^/sample\\-packs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sample\\-packs(?:/)?$"
+    },
+    {
+      "page": "/sign-up",
+      "regex": "^/sign\\-up(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sign\\-up(?:/)?$"
+    },
+    {
+      "page": "/sitemap",
+      "regex": "^/sitemap(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap(?:/)?$"
+    },
+    {
+      "page": "/templates",
+      "regex": "^/templates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/templates(?:/)?$"
+    },
+    {
+      "page": "/terms",
+      "regex": "^/terms(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms(?:/)?$"
+    },
+    {
+      "page": "/upload",
+      "regex": "^/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/upload(?:/)?$"
+    },
+    {
+      "page": "/verify-email",
+      "regex": "^/verify\\-email(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/verify\\-email(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
